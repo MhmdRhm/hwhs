@@ -1,0 +1,12 @@
+div {
+    display: flex;
+    width: 450px;
+    flex-direction: column;
+}
+
+div p {
+    margin: 0;
+}
+div h4 {
+    margin-bottom: 0;
+}

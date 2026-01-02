@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+nav ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    list-style-type: none;
+    margin-left: 10px;
+}
+
+section {
+    display: flex;
+    width: 70%;
+    margin-top: 10px;
+}
+
+section .textarea {
+    margin-left: 10px;
+}
+
+.footer_note {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;     
+    text-align: center; 
+    background: #f0f0f0; 
+    padding: 10px;
+}

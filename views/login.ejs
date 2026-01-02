@@ -1,0 +1,13 @@
+<%- include('header', { title: "Student/Staff Access System" }) %>
+    <h4>Please enter your login information to continue</h4>
+    <form action="/login" method="POST">
+        <label for="name">Name: </label>
+        <input type="text" name="name">
+        <label for="username">Password: </label>
+        <input type="password" name="password">
+        <button type="submit">Submit</button>
+        <% if (message) { %>
+            <p class="message"><%= message %></p>
+        <% } %>
+    </form>
+<%- include('footer') %>

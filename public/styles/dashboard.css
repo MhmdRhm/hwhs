@@ -1,0 +1,118 @@
+table {
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+table td, table th {
+    border: 1px solid black;
+    padding: 3px;
+}
+th.semester, th.course, th.grade {
+    cursor: pointer;
+}
+th.semester:hover, th.course:hover, th.grade:hover
+{
+    background-color: whitesmoke;
+}
+td.apply {
+    text-align: center;
+}
+.note { 
+    margin-top: 0;
+}
+.teacher_name {
+    margin-top: 0;
+}
+.nostudent_note {
+    color: red;
+}
+
+.admin-dashboard-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: space-evenly;
+}
+
+.semester-panel {
+    width: 150px;
+}
+
+.semester-panel table {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.semester-panel h4 {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.add-semester-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.add-semester-form button {
+    margin-top: 10px;
+}
+
+.newclass-panel {
+    width: 200px;
+}
+
+.newclass-panel h4 {
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.newclass-panel table {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.newclass-panel input[type="checkbox"] {
+    margin: auto;
+}
+
+.newclass-panel button {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 100px;
+}
+
+.newclass-panel .newclass-message {
+    color: red;
+    margin-top: 10px;
+}
+
+.newclass-panel td.checkbox { 
+    text-align: center;
+}
+
+.modifyclass-panel h4 {
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.modifyclass-panel {
+    width: 270px;
+}
+
+.modifyclass-panel select { 
+    width: 100%;
+}
+
+.modifyclass-panel table {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.modifyclass-panel table td {
+    text-align: center;
+}
+
+.modifyclass-panel .modify-attendents-btn {
+    width: 100%;
+    margin-top: 10px;
+}

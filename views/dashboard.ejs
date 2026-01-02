@@ -1,0 +1,186 @@
+<%- include('header', { title: "Dashboard" }) %>
+<% if (session && !session.is_staff && !session.is_admin) { %>
+    <h3><%= student.name %></h3>
+    <table>
+        <thead>
+            <tr>
+                <th class="semester"><a href="?sort_by=semester">Semester</a></th>
+                <th class="course"><a href="?sort_by=course">Course</a></th>
+                <th class="grade"><a href="?sort_by=grade">Grade</a></th>
+                <th class="grade">Teacher</th>
+                <th>Comments</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% courses.forEach(course => { %>
+                <tr>
+                    <td><%= course.semester_code %></td>
+                    <td><%= course.title %></td>
+                    <td><%= course.grade %></td>
+                    <td><%= course.teacher_name %></td>
+                    <td><%= course.comments %></td>
+                </tr>
+            <% }) %>     
+        </tbody>
+    </table>
+    <p>(5 = Excellent, 4 = Good, 3 = Average, 2 = Poor, 1 = Failure)</p>
+<% } else if (session && !session.is_staff && session.is_admin) { %>
+    <h3>Admin Dashboard</h3>
+    <p class="teacher_name"><%= session.name %></p>
+    <div class="admin-dashboard-container">
+        <div class="semester-panel">
+            <h4>Add new semester</h4>
+            <hr>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Code</th>
+                        <th>Start date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <% semesters.forEach(semester => { %>
+                        <tr>
+                            <td><%= semester.code %></td>
+                            <td><%= semester.start_date %></td>
+                        </tr>
+                    <% }) %>
+                </tbody>
+            </table>
+            <form action="/dashboard/add-semester" method="POST" class="add-semester-form">
+                <label for="code">Code:</label>
+                <input type="text" name="code" placeholder="406-01" required>
+                <label for="start_date">Start Date:</label>
+                <input type="text" name="start_date" placeholder="2026-01-01" required>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div class="newclass-panel">
+            <h4>Add new class</h4>
+            <hr>
+            <form action="/dashboard/add-class" method="POST">
+                <select name="course_title">
+                    <% courses.forEach(course => { %>
+                        <option value="<%= course.title %>"><%= course.title %></option>
+                    <% }) %>
+                </select>
+                <select name="teacher_id">
+                    <% teachers.forEach(teacher => { %>
+                        <option value="<%= teacher.id %>"><%= teacher.name %></option>
+                    <% }) %>
+                </select>
+                <select name="semester_code">
+                    <option value="<%= current_semester %>"><%= current_semester %></option>
+                </select>
+                <% if (message) { %>
+                    <p class="newclass-message"><%= message %></p>
+                <% } %>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Enrollment</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% students.forEach(student => { %>
+                            <tr>
+                                <td><%= student.name %></td>
+                                <td class="checkbox"><input type="checkbox" name="<%= student.id %>"></td>
+                            </tr>
+                        <% }) %>
+                    </tbody>
+                </table>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div class="modifyclass-panel">
+            <h4>Modify class</h4>
+            <hr>
+            <% if (semester_courses.length >= 1) { %>
+                <form action="/dashboard/modify-class" method='POST'>
+                    <select name="selection">
+                        <% semester_courses.forEach(course => { %>
+                            <option value="<%= course.course_id + '_' + course.teacher_id + '_' + course.semester_id %>">
+                                <%= course.course_name + ' - ' + course.teacher_name %>
+                            </option>
+                        <% }) %>
+                    </select>
+                    <button type="submit" name="action" value="attendents">Attendents</button>
+                    <button type="submit" name="action" value="delete">Delete</button>
+                </form>
+            <% } else { %>
+                <p class="noclass_note">The current semester does not include any defined courses. (<%= current_semester %>) </p>
+            <% } %>
+            <% if (attendent_ids && attendent_ids.length >= 1) { %>
+                <form action="/dashboard/modify-attendents" method="POST">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Enrollment</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <% students.forEach(student => { %>
+                                <tr>
+                                    <td><%= student.name %></td>
+                                    <td><input class="attendent_chkbox" data-sid="<%= student.id %>" type="checkbox" <%= attendent_ids.includes(student.id) ? "checked" : "" %>></td>
+                                    <% if (!attendent_ids.includes(student.id)) { %>
+                                        <input type="hidden" class="attendent_input_<%= student.id %>" name="<%= student.id %>" value="off">
+                                    <% } else { %>
+                                        <input type="hidden" class="attendent_input_<%= student.id %>" name="<%= student.id %>" value="on">
+                                    <% } %>
+                                </tr>
+                            <% }) %>
+                        </tbody>
+                    </table>
+                    <input type="hidden" name="selection" value="<%= selection %>">
+                    <button type="submit" class="modify-attendents-btn">Update</button>
+                </form>
+            <% } %>
+        </div>
+    </div>
+
+<% } else if (session && session.is_staff && !session.is_admin) { %>
+    <h3>Teacher Dashboard</h3>
+    <p class="teacher_name"><%= session.name %></p>
+    <table>
+        <thead>
+            <tr>
+                <th>Student</th>
+                <th>Course</th>
+                <th>Semester</th>
+                <th>Grade</th>
+                <th>Modify</th>
+            </tr>
+        </thead>
+        <% if (courses.length >= 1)  { %>
+            <tbody>
+                <% courses.forEach(course => { %>
+                    <tr>
+                        <td><%= course.student_name %></td>
+                        <td><%= course.course_title %></td>
+                        <td><%= course.semester_code %></td>
+                        <form action="/dashboard/modify-grade" method="POST">
+                            <td><input type="text" style="width: 50px" name="grade" value="<%= course.grade %>" <%= (current_semester !== course.semester_code) ? 'disabled' : '' %> /></td>
+                            <td><input type="text" style="width: 200px" name="comments" value="<%= course.comments %>" <%= (current_semester !== course.semester_code) ? 'disabled' : '' %> /></td>
+                            <td class="apply">
+                                <button type="submit" <%= (current_semester !== course.semester_code) ? 'disabled' : '' %> >Apply</button>
+                            </td>
+                            <input type="text" name="student_id" value="<%= course.student_id %>" hidden>
+                            <input type="text" name="teacher_id" value="<%= course.teacher_id %>" hidden>
+                            <input type="text" name="semester_id" value="<%= course.semester_id %>" hidden>
+                            <input type="text" name="course_id" value="<%= course.course_id %>" hidden>
+                        </form>
+                    </tr>
+                <% }) %>     
+            </tbody>
+        <% } else { %>
+            <p class="nostudent_note">You've had no students.</p>
+        <% } %>
+    </table>
+    <p>( Current semster is  <%= current_semester %> )</p>
+    <p class="note">( Only this semester’s student grades can be modified. )</p>
+<% } %>
+<%- include('footer') %>

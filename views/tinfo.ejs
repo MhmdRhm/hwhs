@@ -1,0 +1,11 @@
+<%- include('header', { title: "Teacher Info" }) %>
+    <h3>Staff Information</h3>
+    <div>
+        <h4><%= teacher.name %></h4>
+        <p><%= teacher.subject %></p>
+        <p><a href="#"><%= teacher.email %></a></p>
+        <br>
+        <p>Teacher description:</p>
+        <p><%= teacher.description %></p>
+    </div>
+<%- include('footer') %>

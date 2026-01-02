@@ -1,0 +1,465 @@
+{
+  "staff": [
+    {
+      "id": 1,
+      "name": "Mr. Adam Smith",
+      "subject": "Geometry",
+      "email": "asmith@holycross.edu",
+      "description": "Hello everyone! Here at Holy Word Highschool, I teach geometry to most of the students. Some students also know me for running the school wrestling team.",
+      "password": "encrypted"
+    },
+    {
+      "id": 2,
+      "name": "Mr. Alfred Johnson",
+      "subject": "Algebra",
+      "email": "ajohnson@holycross.edu",
+      "description": "Hello everyone! At Holy Word Highschool, I teach students algebra and geometry. Because of the importance of these subjects, I expect students to try hard and havea good time. Remember everyone, math is fun!",
+      "password": "encrypted"
+    },
+    {
+      "id": 3,
+      "name": "Mr. Corey Beelke",
+      "subject": "Latin",
+      "email": "cbeelke@holycross.edu",
+      "description": "Hello, I'm Mr. Beelke. I teach latin at Holy Word and I believe the only way to really learn a language is by total imersion. That is why these are some of the only English words you will ever see me use. In my class all students must participate to do well.",
+      "password": "encrypted"
+    },
+    {
+      "id": 4,
+      "name": "Mr. Edward Anderson",
+      "subject": "Physics",
+      "email": "eanderson@holycross.edu",
+      "description": "Hello all. I am Mr. Anderson and I teach physics to all of the eager young minds at Holy Word. In my classes, I cover work all the way from Newton to Einstein.",
+      "password": "encrypted"
+    },
+    {
+      "id": 5,
+      "name": "Mr. Gordon Freeman",
+      "subject": "Economics",
+      "email": "gfreeman@holycross.edu",
+      "description": "Welcome to the Holy Word site! My name is Gordon Freeman and I teach government and economics to all seniors. I also teach accounting and tutor in math after school.",
+      "password": "encrypted"
+    },
+    {
+      "id": 6,
+      "name": "Mr. Henry Mathison",
+      "subject": "Music",
+      "email": "hmathison@holycross.edu",
+      "description": "Hello, my name is Mr. Mathison. For anything related to music, come to me. I teach music theory, electronic music, and choir at Holy Word and run the choir after school.",
+      "password": "encrypted"
+    },
+    {
+      "id": 7,
+      "name": "Mr. Jason Broccardo",
+      "subject": "History",
+      "email": "jbroccardo@holycross.edu",
+      "description": "Children are meant to be punished. They are meant to be seen and not heard, and they exist soley to serve adults.",
+      "password": "encrypted"
+    },
+    {
+      "id": 8,
+      "name": "Mr. Jonathan Goodman",
+      "subject": "Bible Study",
+      "email": "jgoodman@holycross.edu",
+      "description": "Hello everyone. My name is Mr. Goodman and I teach Bible Study at Holy Word. Because religion is so important here, I demand that all of my students do their best. staff are not only based on effort, however. All students MUST study hard or they will fail my course.",
+      "password": "encrypted"
+    },
+    {
+      "id": 9,
+      "name": "Mr. Matthew Howard",
+      "subject": "Alegra II Precalculus",
+      "email": "mhoward@holycross.edu",
+      "description": "Hello. My name is Mr. Howard and I teach Algebra II and Precalculus at Holy Word. Afterschool you will find me coaching girls volleyball.",
+      "password": "encrypted"
+    },
+    {
+      "id": 10,
+      "name": "Mrs. Emily Reeves",
+      "subject": "English",
+      "email": "ereeves@holycross.edu",
+      "description": "Hello! In my english classes at Holy Word, each student is given a myriad of types of literature, ranging from the Bible to epics like The Odyssey, everyone gets something new. I expect all of my students to work hard and if they do, they are rewarded.",
+      "password": "encrypted"
+    },
+    {
+      "id": 11,
+      "name": "Mrs. Samantha Miller",
+      "subject": "Biology",
+      "email": "smiller@holycross.edu",
+      "description": "Hello Holy Word students! I teach Biology for the freshman class. My philosophy is, if you pay attention in class, show up every day and obey all teacher instructions, you will receive good marks. You decide what grade you get.",
+      "password": "encrypted"
+    },
+    {
+      "id": 12,
+      "name": "Mrs. Jill Curtis",
+      "subject": "Chemistry",
+      "email": "jcurtis@holycross.edu",
+      "description": "Hello! My name is Mrs. Curtis and I teach Chemistry at Holy Word. Although this is a serious class, everyone has fun. Throughout the year we do experiments and other things to make sure all the students are interested and learning.",
+      "password": "encrypted"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Zach Sanchez",
+      "password": "encrypted"
+    },
+    {
+      "id": 2,
+      "name": "Emily Johnson",
+      "password": "encrypted"
+    },
+    {
+      "id": 3,
+      "name": "Marcus Lee",
+      "password": "encrypted"
+    },
+    {
+      "id": 4,
+      "name": "Sophia Patel",
+      "password": "encrypted"
+    },
+    {
+      "id": 5,
+      "name": "Daniel Kim",
+      "password": "encrypted"
+    },
+    {
+      "id": 6,
+      "name": "Olivia Brown",
+      "password": "encrypted"
+    },
+    {
+      "id": 7,
+      "name": "Ethan Garcia",
+      "password": "encrypted"
+    },
+    {
+      "id": 8,
+      "name": "Hannah Wilson",
+      "password": "encrypted"
+    },
+    {
+      "id": 9,
+      "name": "Noah Martinez",
+      "password": "encrypted"
+    },
+    {
+      "id": 10,
+      "name": "Ava Thompson",
+      "password": "encrypted"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Geometry"
+    },
+    {
+      "id": 2,
+      "title": "Biology"
+    },
+    {
+      "id": 3,
+      "title": "History"
+    },
+    {
+      "id": 4,
+      "title": "English Literature"
+    },
+    {
+      "id": 5,
+      "title": "Latin"
+    },
+    {
+      "id": 6,
+      "title": "Chemistry"
+    },
+    {
+      "id": 7,
+      "title": "Physical Education"
+    },
+    {
+      "id": 8,
+      "title": "Music Theory"
+    },
+    {
+      "id": 9,
+      "title": "Economics"
+    },
+    {
+      "id": 10,
+      "title": "Physics"
+    }
+  ],
+  "semesters": [
+    {
+      "id": 1,
+      "code": "405-1",
+      "start_date": "2025-01-01"
+    },
+    {
+      "id": 2,
+      "code": "405-2",
+      "start_date": "2025-06-01"
+    }
+  ],
+  "students_courses": [
+    {
+      "student_id": 1,
+      "semester_id": 1,
+      "course_id": 1,
+      "teacher_id": 1,
+      "grade": 3,
+      "comments": "Struggles to stay focused in Mr. Smith’s geometry class"
+    },
+    {
+      "student_id": 1,
+      "semester_id": 2,
+      "course_id": 5,
+      "teacher_id": 3,
+      "grade": 2,
+      "comments": "Needs more participation in Mr. Beelke’s Latin immersion"
+    },
+    {
+      "student_id": 2,
+      "semester_id": 1,
+      "course_id": 2,
+      "teacher_id": 11,
+      "grade": 4,
+      "comments": "Shows excellent lab work in Mrs. Miller’s biology class"
+    },
+    {
+      "student_id": 2,
+      "semester_id": 1,
+      "course_id": 3,
+      "teacher_id": 7,
+      "grade": 5,
+      "comments": "Strong historical knowledge in Mr. Broccardo’s history lessons"
+    },
+    {
+      "student_id": 2,
+      "semester_id": 2,
+      "course_id": 4,
+      "teacher_id": 10,
+      "grade": 3,
+      "comments": "Solid writing skills in Mrs. Reeves’ literature class"
+    },
+    {
+      "student_id": 2,
+      "semester_id": 2,
+      "course_id": 9,
+      "teacher_id": 5,
+      "grade": 4,
+      "comments": "Good analytical skills in Mr. Freeman’s economics course"
+    },
+    {
+      "student_id": 3,
+      "semester_id": 2,
+      "course_id": 5,
+      "teacher_id": 3,
+      "grade": 2,
+      "comments": "Needs improvement in Latin immersion activities"
+    },
+    {
+      "student_id": 3,
+      "semester_id": 1,
+      "course_id": 6,
+      "teacher_id": 12,
+      "grade": 3,
+      "comments": "Average performance in Mrs. Curtis’ chemistry experiments"
+    },
+    {
+      "student_id": 3,
+      "semester_id": 2,
+      "course_id": 7,
+      "teacher_id": 9,
+      "grade": 4,
+      "comments": "Active in Mr. Howard’s physical education sessions"
+    },
+    {
+      "student_id": 4,
+      "semester_id": 1,
+      "course_id": 3,
+      "teacher_id": 7,
+      "grade": 5,
+      "comments": "Outstanding essays in history class"
+    },
+    {
+      "student_id": 4,
+      "semester_id": 2,
+      "course_id": 8,
+      "teacher_id": 6,
+      "grade": 4,
+      "comments": "Creative projects in Mr. Mathison’s music theory course"
+    },
+    {
+      "student_id": 5,
+      "semester_id": 2,
+      "course_id": 6,
+      "teacher_id": 12,
+      "grade": 3,
+      "comments": "Average performance in chemistry labs"
+    },
+    {
+      "student_id": 5,
+      "semester_id": 1,
+      "course_id": 1,
+      "teacher_id": 2,
+      "grade": 4,
+      "comments": "Good math foundation in Mr. Johnson’s algebra and geometry"
+    },
+    {
+      "student_id": 5,
+      "semester_id": 2,
+      "course_id": 10,
+      "teacher_id": 4,
+      "grade": 2,
+      "comments": "Struggles with concepts in Mr. Anderson’s physics class"
+    },
+    {
+      "student_id": 5,
+      "semester_id": 1,
+      "course_id": 9,
+      "teacher_id": 5,
+      "grade": 3,
+      "comments": "Decent economics knowledge under Mr. Freeman"
+    },
+    {
+      "student_id": 6,
+      "semester_id": 1,
+      "course_id": 4,
+      "teacher_id": 10,
+      "grade": 4,
+      "comments": "Strong analytical skills in Mrs. Reeves’ literature class"
+    },
+    {
+      "student_id": 6,
+      "semester_id": 2,
+      "course_id": 2,
+      "teacher_id": 11,
+      "grade": "3",
+      "comments": "Excellent lab work in biology"
+    },
+    {
+      "student_id": 7,
+      "semester_id": 2,
+      "course_id": 7,
+      "teacher_id": 9,
+      "grade": 5,
+      "comments": "Very athletic in Mr. Howard’s PE class"
+    },
+    {
+      "student_id": 7,
+      "semester_id": 1,
+      "course_id": 8,
+      "teacher_id": 6,
+      "grade": 4,
+      "comments": "Creative artwork in choir and music theory"
+    },
+    {
+      "student_id": 7,
+      "semester_id": 2,
+      "course_id": 9,
+      "teacher_id": 5,
+      "grade": 3,
+      "comments": "Solid economics understanding in government and economics"
+    },
+    {
+      "student_id": 7,
+      "semester_id": 1,
+      "course_id": 10,
+      "teacher_id": 4,
+      "grade": 4,
+      "comments": "Strong grasp of Newton to Einstein in physics"
+    },
+    {
+      "student_id": 8,
+      "semester_id": 1,
+      "course_id": 10,
+      "teacher_id": 4,
+      "grade": 4,
+      "comments": "Strong physics skills in Mr. Anderson’s class"
+    },
+    {
+      "student_id": 8,
+      "semester_id": 1,
+      "course_id": 1,
+      "teacher_id": 2,
+      "grade": 5,
+      "comments": "Excellent math student in algebra and geometry"
+    },
+    {
+      "student_id": 8,
+      "semester_id": 2,
+      "course_id": 3,
+      "teacher_id": 7,
+      "grade": "4",
+      "comments": "Average essays in history"
+    },
+    {
+      "student_id": 9,
+      "semester_id": 2,
+      "course_id": 5,
+      "teacher_id": 3,
+      "grade": 4,
+      "comments": "Good participation in Latin immersion"
+    },
+    {
+      "student_id": 9,
+      "semester_id": 1,
+      "course_id": 6,
+      "teacher_id": 12,
+      "grade": 2,
+      "comments": "Needs chemistry practice in Mrs. Curtis’ labs"
+    },
+    {
+      "student_id": 10,
+      "semester_id": 1,
+      "course_id": 9,
+      "teacher_id": 5,
+      "grade": 3,
+      "comments": "Average economics knowledge in Mr. Freeman’s class"
+    },
+    {
+      "student_id": 10,
+      "semester_id": 1,
+      "course_id": 4,
+      "teacher_id": 10,
+      "grade": 4,
+      "comments": "Strong literature analysis in Mrs. Reeves’ class"
+    },
+    {
+      "student_id": 10,
+      "semester_id": 2,
+      "course_id": 2,
+      "teacher_id": 11,
+      "grade": 5,
+      "comments": "Excellent biology projects in Mrs. Miller’s class"
+    },
+    {
+      "student_id": 10,
+      "semester_id": 2,
+      "course_id": 7,
+      "teacher_id": 9,
+      "grade": 4,
+      "comments": "Active in sports during PE"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "name": "Mr. Alireza Afshari",
+      "password": "encrypted"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "1767299147190",
+      "name": "Mr. Alireza Afshari",
+      "createdAt": 1767299147197,
+      "is_staff": false,
+      "is_admin": true,
+      "user_id": 1
+    }
+  ]
+}

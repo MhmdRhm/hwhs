@@ -1,0 +1,24 @@
+<%- include('header', { title: "Holy Word High School" }) %>
+    <section>
+        <div class="sidebar">
+            <img src="images/side.jpg" alt="side">
+        </div>
+        <div class="textarea">
+            <h4>
+                Holy Word High School seeks to bring the knowledge of God and His Word to the youth of America. We teach kids wholesome family values and a strong sense of morality so that they may enter the working world full of the spirit and blessings of the Lord.
+            </h4>
+            <p>
+                We invite parents to visit our school campus and explore the virtues your son or daughter will be receiving by attending Holy Word High. For more information, please give us a call at 630-123-5555.
+            </p>
+            <% if (!session || !session.is_staff) { %>
+                <a href="/login"><h3>Hey kids! Check your grades online!</h3></a>
+            <% } %>
+            <b><i>Latest updates:</i></b>
+            <ul>
+                <li>Holy Word Tigers places second in the annual Oklahoma Baptist Volleyball Tournament!</li>
+                <li>Holy Word Math Team goes wild over the mathmatical glory and grace of God</li>
+                <li>New school counselor helps teens find eternal salvation</li>
+            </ul>
+        </div>
+    </section>
+<%- include('footer') %>

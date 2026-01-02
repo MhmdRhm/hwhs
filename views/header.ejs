@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <% if (title === "Student/Staff Access System") { %>
+        <link rel="stylesheet" href="/styles/login.css">
+    <% } else if (title === "Staff Listing") { %>
+        <link rel="stylesheet" href="/styles/staff.css">
+    <% } else if (title === "Teacher Info") { %>
+        <link rel="stylesheet" href="/styles/tinfo.css">
+    <% } else if (title === "Dashboard") { %>
+        <link rel="stylesheet" href="/styles/dashboard.css">
+        <script src="/js/dashboard.js" defer></script>
+    <% } %>
+    <link rel="stylesheet" href="/styles/index.css">
+    <title><%= title %></title>
+</head>
+<body>
+    <img src="/images/logo.jpg" alt="logo">
+    <nav>
+        <ul>
+            <li><a href="/">Home Page</a></li>
+            <li>|</li>
+            <li><a href="/staff">Staff Listing</a></li>
+            <li>|</li>
+            <% if (session) { %>
+                <li><a href="/dashboard">Dashboard</a></li>
+            <% } else { %>
+                <li><a href="/login">Student/Staff Access System</a></li>
+            <% } %>
+            <% if (session) { %>
+                <li>|</li>
+                <li><a href="/logout">Logout</a></li>
+            <% } %>
+        </ul>
+    </nav>
